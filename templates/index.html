@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tahir Azam's portfolio and Azure Flask lab project.">
+  <title>Tahir Azam | Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">PERSONAL PORTFOLIO</p>
+      <h1>Hi, I'm Tahir Azam.</h1>
+      <p class="lead">
+        Welcome to my Flask web application, built with Python and prepared
+        for deployment to Microsoft Azure App Service using GitHub Actions.
+      </p>
+      <a class="button" href="#about">Explore my project</a>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About this project</h2>
+      <h4>Team Members</h4>
+      <div class="tags">
+        <span>Kaleem Hussaini </span><span>Muhammad Salman</span><span>Nida Saeed </span><span>Yasir</span><span>Ali Shan Danish</span><span>Jawaria Sadaf</span>
+      </div>
+      <p>
+        This is a starter portfolio website created as part of an Azure
+        App Service CI/CD lab. The source code is maintained in GitHub,
+        and the deployment workflow can publish updates automatically.
+      </p>
+      <div class="tags">
+        <span>Python</span><span>Flask</span><span>GitHub Actions</span><span>Azure App Service</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>© {{ 2026 }} Muhammad Salman · Flask + Azure learning project</p>
+      <p><a href="/health">Application health check</a></p>
+    </footer>
+  </main>
+</body>
+</html>
