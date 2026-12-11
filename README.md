@@ -1,4 +1,4 @@
-# Muhammad Salman — Azure Flask Portfolio Lab
+# Misbah UL Haq — Azure Flask Portfolio Lab
 
 This project is a starter Flask website prepared for deployment to **Azure App Service (Linux, Python 3.12)** through **GitHub Actions**.
 
