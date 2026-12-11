@@ -5,7 +5,7 @@ This project is a starter Flask website prepared for deployment to **Azure App S
 ## 1. Project structure
 
 ```text
-Muhammad_Salman_AzureFlaskLab/
+Misbah_ul_Haq_AzureFlaskLab/
 ├── .github/
 │   └── workflows/
 │       └── azure-deploy.yml
@@ -49,7 +49,7 @@ Create an empty GitHub repository (do not initialize it with a README, license, 
 git init
 git branch -M main
 git add .
-git commit -m "Initial Muhammad Salman Flask portfolio"
+git commit -m "Initial Misbah Ul Haq Flask portfolio"
 git remote add origin https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPOSITORY.git
 git push -u origin main
 ```
@@ -66,7 +66,7 @@ Create an Azure App Service Web App with these settings:
 - Region: a region available to your subscription
 - Pricing: review the displayed price; select a free tier only if Azure offers it for this configuration and your subscription
 
-Choose a globally unique Web App name. The example below is `muhammadsalmanportfolio`; if Azure says it is unavailable, choose another name.
+Choose a globally unique Web App name. The example below is `misbahulhaqportfolio`; if Azure says it is unavailable, choose another name.
 
 ## 5. Configure Azure App Service
 
@@ -110,7 +110,7 @@ The service principal needs sufficient permission to deploy to the specific Web 
 Open `.github/workflows/azure-deploy.yml` and change:
 
 ```yaml
-AZURE_WEBAPP_NAME: muhammadsalmanportfolio
+AZURE_WEBAPP_NAME: misbahulhaqportfolio
 ```
 
 to the exact name of the Azure Web App you actually created. Save the file.
